@@ -1,0 +1,6 @@
+openai
+faiss-cpu
+tiktoken
+numpy
+streamlit
+python-dotenv
