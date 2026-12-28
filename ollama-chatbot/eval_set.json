@@ -1,0 +1,72 @@
+[
+  {
+    "question": "What are the main parts of an ISO 8583 message?",
+    "reference_answer": "A message type identifier (MTI), one or more bitmaps, and the data elements.",
+    "evidence": ["message type identifier"]
+  },
+  {
+    "question": "How many digits does the message type identifier (MTI) have?",
+    "reference_answer": "Four digits.",
+    "evidence": ["message type identifier"]
+  },
+  {
+    "question": "What does the first digit of the MTI indicate?",
+    "reference_answer": "The version of ISO 8583 (0 for 1987, 1 for 1993, 2 for 2003).",
+    "evidence": ["version of ISO 8583"]
+  },
+  {
+    "question": "What does the second digit of the MTI represent?",
+    "reference_answer": "The message class, for example authorization, financial, or reversal.",
+    "evidence": ["message class"]
+  },
+  {
+    "question": "How large is the primary bitmap and what does bit 1 indicate?",
+    "reference_answer": "The primary bitmap is 64 bits, and bit 1 indicates whether a secondary bitmap is present.",
+    "evidence": ["secondary bitmap"]
+  },
+  {
+    "question": "What is data element 2 used for?",
+    "reference_answer": "It carries the primary account number (PAN).",
+    "evidence": ["primary account number"]
+  },
+  {
+    "question": "What is the processing code data element?",
+    "reference_answer": "A six-digit code that identifies the type of transaction and the accounts affected.",
+    "evidence": ["processing code"]
+  },
+  {
+    "question": "How is the transaction amount carried in an ISO 8583 message?",
+    "reference_answer": "In the amount, transaction data element, as a 12-digit numeric field.",
+    "evidence": ["amount, transaction"]
+  },
+  {
+    "question": "What is the transmission date and time field and what format does it use?",
+    "reference_answer": "Data element 7, ten digits in MMDDhhmmss format.",
+    "evidence": ["transmission date and time"]
+  },
+  {
+    "question": "What is the system trace audit number?",
+    "reference_answer": "A six-digit number assigned by the message sender to identify a transaction.",
+    "evidence": ["trace audit number"]
+  },
+  {
+    "question": "What is the retrieval reference number?",
+    "reference_answer": "A 12-character reference used to identify and retrieve a transaction.",
+    "evidence": ["retrieval reference number"]
+  },
+  {
+    "question": "What does the response code data element contain?",
+    "reference_answer": "A two-character code showing the result of a request; 00 means approved.",
+    "evidence": ["response code"]
+  },
+  {
+    "question": "What does LLVAR mean?",
+    "reference_answer": "A variable-length field whose value is preceded by a two-digit length indicator.",
+    "evidence": ["LLVAR"]
+  },
+  {
+    "question": "How is the transaction currency represented?",
+    "reference_answer": "As a three-digit numeric currency code in the currency code, transaction data element.",
+    "evidence": ["currency code"]
+  }
+]

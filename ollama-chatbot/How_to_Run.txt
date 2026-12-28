@@ -1,0 +1,18 @@
+How to run on command prompt:
+
+Step 1: cd "path of the folder in which the .py file is present"
+Step 2: python chatbot.py
+
+How to run on VS Code:
+
+Step 1: Open the ollama-chatbot folder in VS Code, then open the built-in terminal
+        Paste this into the VS Code terminal: python chatbot.py
+
+Alternatively, you can open chatbot.py in VS Code and click the Run (▶) button at the top right.
+
+
+
+
+Install
+
+ollama pull nomic-embed-text
